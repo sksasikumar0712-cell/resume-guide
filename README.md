@@ -1,0 +1,3 @@
+# AI Resume Toolkit
+
+Independent free guide by productwithsasi. Static HTML, CSS, and JavaScript with six original editable RTF templates, five prompts, and a 14-item checklist. No API keys or backend. Deploy the root directory on GitHub Pages or Vercel (Other, no build). Update absolute Open Graph URLs if using another host. The floating follow CTA appears while scrollY is below one viewport height, hides at or beyond that threshold, and returns near the top. Footer and navbar links remain. Checklist state is local only. External tool accounts may be required. Templates are original placeholders, not a personal resume. The preview depicts the same template text; actual RTF page rendering varies by editor. No ATS guarantee.
